@@ -102,8 +102,8 @@ As **Vice Chair Media of IEEE IAS IUB**, I contribute to:
 ## 📫 Connect With Me
 
 - **GitHub:** [@mts373](https://github.com/mts373)
-- **LinkedIn:** [Add your LinkedIn profile URL]
-- **Email:** [Add your professional email]
+- **LinkedIn:**( www.linkedin.com/in/muhammad-mudassir-iub )
+- **Email:** [mudasirtariq409@gmail.com]
 
 ---
 
